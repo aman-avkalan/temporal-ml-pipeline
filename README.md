@@ -255,7 +255,7 @@ This structure easily extends to:
 
 ## Takeaway
 
-This project shows the **upper-layer architecture** of a Temporal-powered ML system:
+This project shows the **architecture** of a Temporal-powered ML system:
 
 > Temporal controls *when and how* ML steps run.
 > Activities control *what computation happens*.
